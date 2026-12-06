@@ -1,2 +1,3 @@
-a = 5 b = a
+a = 5
+b = a
 print(b)
